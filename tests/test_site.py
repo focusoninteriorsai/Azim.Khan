@@ -15,6 +15,8 @@ class Document(HTMLParser):
         self.ids = []
         self.references = []
         self.images = []
+        self.image_links = []
+        self.gallery_buttons = []
         self.feed(text)
 
     def handle_starttag(self, tag, attrs):
@@ -27,6 +29,10 @@ class Document(HTMLParser):
                 self.references.append(value)
         if tag == 'img':
             self.images.append(attrs)
+        if tag == 'a' and urlsplit(attrs.get('href', '')).path.lower().endswith(('.webp', '.jpg', '.jpeg', '.png')):
+            self.image_links.append(attrs['href'])
+        if tag == 'button' and ('g-item' in attrs.get('class', '').split() or 'photo ' in attrs.get('aria-label', '')):
+            self.gallery_buttons.append(attrs)
 
 
 class StaticSiteTests(unittest.TestCase):
@@ -60,12 +66,19 @@ class StaticSiteTests(unittest.TestCase):
         # Logo styling must work in normal, JavaScript-enabled browsing as well.
         self.assertIn('.marquee-track img{width:160px;height:72px', home.split('</noscript>', 1)[1])
 
-    def test_gallery_links_have_no_script_fallback(self):
-        for page in ROOT.glob('project-*.html'):
+    def test_project_gallery_stays_on_site(self):
+        for page in [ROOT / 'projects.html', *ROOT.glob('project-*.html')]:
             with self.subTest(page=page.name):
                 text = page.read_text(encoding='utf-8')
-                self.assertIn('<a class="g-item', text)
-                self.assertIn("event.preventDefault(); open(i)", text)
+                self.assertIn('assets/js/gallery.js', text)
+                self.assertIn('assets/css/gallery.css', text)
+                self.assertIn('Full photographs are shown below', text)
+                self.assertNotIn('href="assets/project-photos/', text)
+                self.assertNotIn('<a class="g-item', text)
+                document = self.documents[page.name]
+                self.assertFalse(document.image_links)
+                self.assertGreater(len(document.gallery_buttons), 0)
+                self.assertTrue(all('disabled' in button and button.get('type') == 'button' for button in document.gallery_buttons))
 
     def test_contact_details_and_no_script_navigation(self):
         for page in PAGES:
