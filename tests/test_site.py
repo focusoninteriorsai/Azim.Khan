@@ -85,8 +85,21 @@ class StaticSiteTests(unittest.TestCase):
             with self.subTest(page=page.name):
                 self.assertIn('href="media.html"', page.read_text(encoding='utf-8'))
         text = (ROOT / 'media.html').read_text(encoding='utf-8')
-        for source in ('rprealtyplus.com', 'medianews4u.com', 'commercialdesignindia.com', 'architectureupdate.in'):
-            self.assertIn(source, text)
+        stories = {
+            'blog-growth-built-on-delivery.html': ('growth-built-on-delivery.webp', 'rprealtyplus.com'),
+            'blog-the-people-behind-the-process.html': ('the-people-behind-the-process.webp', 'medianews4u.com'),
+            'blog-from-concept-to-handover.html': ('from-concept-to-handover.webp', 'commercialdesignindia.com'),
+            'blog-design-vision-on-the-ground.html': ('design-vision-on-the-ground.webp', 'architectureupdate.in'),
+        }
+        for name, (image, source) in stories.items():
+            with self.subTest(story=name):
+                self.assertIn(f'href="{name}"', text)
+                self.assertIn(f'assets/media/{image}', text)
+                article = (ROOT / name).read_text(encoding='utf-8')
+                self.assertIn(f'assets/media/{image}', article)
+                self.assertIn(source, article)
+                self.assertIn('href="media.html#stories"', article)
+                self.assertIn('Original source', article)
         self.assertIn('advertorial', text)
         projects = (ROOT / 'projects.html').read_text(encoding='utf-8').lower()
         self.assertNotIn('roushan62.github.io/focuson', projects)
