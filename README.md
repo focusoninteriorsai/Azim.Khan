@@ -9,3 +9,7 @@ Static multi-page portfolio for Azim Khan and FocusOn Interiors. Open `index.htm
 - Project walkthroughs are linked to the FocusOn LinkedIn video feed. LinkedIn embeds require individual public post embed URLs; the company feed itself is not an embeddable video.
 - The site uses the supplied profile photo and the contact details provided for this update.
 - To deploy, publish the files to a static host. Set `404.html` as the custom error page and make social preview image URLs absolute once the public site URL is known.
+
+## Checks
+
+Run `python3 -m unittest discover -s tests -v` to check local links, image paths, contact details, portraits and no-JavaScript gallery fallbacks.
