@@ -80,6 +80,18 @@ class StaticSiteTests(unittest.TestCase):
                 self.assertGreater(len(document.gallery_buttons), 0)
                 self.assertTrue(all('disabled' in button and button.get('type') == 'button' for button in document.gallery_buttons))
 
+    def test_media_navigation_and_sources(self):
+        for page in PAGES:
+            with self.subTest(page=page.name):
+                self.assertIn('href="media.html"', page.read_text(encoding='utf-8'))
+        text = (ROOT / 'media.html').read_text(encoding='utf-8')
+        for source in ('rprealtyplus.com', 'medianews4u.com', 'commercialdesignindia.com', 'architectureupdate.in'):
+            self.assertIn(source, text)
+        self.assertIn('advertorial', text)
+        projects = (ROOT / 'projects.html').read_text(encoding='utf-8').lower()
+        self.assertNotIn('roushan62.github.io/focuson', projects)
+        self.assertNotIn('focusoninteriorsai.github.io/azim.khan-vcard', projects)
+
     def test_contact_details_and_no_script_navigation(self):
         for page in PAGES:
             with self.subTest(page=page.name):
@@ -87,7 +99,7 @@ class StaticSiteTests(unittest.TestCase):
                 self.assertIn('mailto:kazim5942@gmail.com', text)
                 self.assertIn('tel:+919910565534', text)
                 self.assertNotIn('info@focusoninterior.in', text)
-                self.assertIn('@media(max-width:1120px){.site-header{position:relative', text)
+                self.assertIn('@media(max-width:1200px){.site-header{position:relative', text)
 
 
 if __name__ == '__main__':
