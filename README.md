@@ -4,7 +4,7 @@ Static multi-page portfolio for Azim Khan and FocusOn Interiors. Open `index.htm
 
 ## Project and media updates
 
-- `media.html` presents source-linked, rewritten summaries of press coverage of Azim Khan. Syndicated copies are grouped together; the company merger release is marked as advertorial context.
+- `media.html` presents four image-led cards linking to on-site, source-linked rewritten summaries of press coverage of Azim Khan. Optimised copies of the supplied headline images are in `assets/media/`. Syndicated copies are grouped together; the company merger release is marked as advertorial context.
 
 - `projects.html` contains selected projects, a sector filter, client logos, PMC and project partner logos, and photo collections grouped according to the supplied folders. Original photos remain in their respective folders; optimized copies are in `assets/project-photos/`.
 - Client and partner logos are in `assets/logos/`; several are cropped from the FocusOn company deck.
