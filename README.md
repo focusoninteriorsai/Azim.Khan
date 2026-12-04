@@ -12,4 +12,6 @@ Static multi-page portfolio for Azim Khan and FocusOn Interiors. Open `index.htm
 
 ## Checks
 
-Run `python3 -m unittest discover -s tests -v` to check local links, image paths, contact details, portraits and no-JavaScript gallery fallbacks.
+Run `python3 -m unittest discover -s tests -v` to check local links, image paths, contact details, portraits and on-site galleries and their no-JavaScript fallback.
+
+Project gallery images open in an on-page viewer, with controls, keyboard arrows and swipe navigation scoped to the chosen project or collection. Without JavaScript, the galleries show full photographs inline.
