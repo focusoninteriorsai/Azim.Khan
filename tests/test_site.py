@@ -115,5 +115,19 @@ class StaticSiteTests(unittest.TestCase):
                 self.assertIn('@media(max-width:1200px){.site-header{position:relative', text)
 
 
+    def test_project_photo_collections_match_assets(self):
+        text = (ROOT / 'projects.html').read_text(encoding='utf-8')
+        for folder in ('pernod-ricard', 'schindler', 'bajaj', 'luminous', 'ltfs-1', 'ltfs-2', 'ltfs-3'):
+            with self.subTest(collection=folder):
+                files = sorted((ROOT / 'assets' / 'project-photos' / folder).glob('*.webp'))
+                self.assertGreater(len(files), 0)
+                self.assertIn(f'id="photos-{folder}"', text)
+                for file in files:
+                    self.assertIn(f'src="assets/project-photos/{folder}/{file.name}"', text)
+        self.assertNotIn('interior view', text)
+        for anchor in ('#photos-pernod-ricard', '#photos-schindler', '#photos-bajaj'):
+            self.assertIn(f'href="{anchor}"', text)
+
+
 if __name__ == '__main__':
     unittest.main()
