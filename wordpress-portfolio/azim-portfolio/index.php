@@ -1,0 +1,1 @@
+<?php get_header(); ?><main class="wrap section"><h1><?php bloginfo('name'); ?></h1><?php if(have_posts()):while(have_posts()):the_post(); ?><article><h2><?php the_title(); ?></h2><?php the_content(); ?></article><?php endwhile; else: ?><p>Welcome to the Azim Khan portfolio.</p><?php endif; ?></main><?php get_footer(); ?>

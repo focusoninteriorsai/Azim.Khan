@@ -1,0 +1,1 @@
+<footer class="site-footer"><div class="wrap footer-inner"><span>© <?php echo esc_html(wp_date('Y')); ?> Azim Khan · FocusOn Interiors</span><div class="footer-links"><a href="https://www.linkedin.com/in/azim-khan-1424561a9/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="mailto:kazim5942@gmail.com">Email</a></div></div></footer><?php wp_footer(); ?></body></html>
