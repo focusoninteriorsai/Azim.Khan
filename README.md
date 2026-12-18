@@ -2,6 +2,15 @@
 
 Static multi-page portfolio for Azim Khan and FocusOn Interiors. Open `index.html` or run `python3 -m http.server 8000` from the project directory. There is no build step or backend.
 
+## WordPress version (Hostinger)
+
+`wordpress-portfolio/` packages this same site for a self-hosted WordPress install so
+content can be edited in wp-admin: upload `wordpress-portfolio/azim-portfolio.zip` as a
+theme, then import `wordpress-portfolio/azim-content.xml`. Step-by-step (Hinglish) setup
+guide: `wordpress-portfolio/README.md`. After changing the static site, regenerate the
+package with `python3 wordpress-portfolio/tools/build_package.py` (validated by
+`tests/test_wordpress_package.py`).
+
 ## Project and media updates
 
 - `media.html` presents four image-led cards linking to on-site, source-linked rewritten summaries of press coverage of Azim Khan. Optimised copies of the supplied headline images are in `assets/media/`. Syndicated copies are grouped together; the company merger release is marked as advertorial context.
