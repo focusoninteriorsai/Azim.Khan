@@ -1,0 +1,17 @@
+/* Shared, project-scoped image viewer */
+.photo-grid button{display:block;width:100%;padding:0;border:0;overflow:hidden;border-radius:8px;aspect-ratio:4/3;background:#222;cursor:zoom-in}
+.photo-grid button:hover img{transform:scale(1.05)}
+.photo-grid button:focus-visible,.g-item:focus-visible{outline:3px solid #fff;outline-offset:3px}
+body.gallery-open{overflow:hidden}
+.gallery-viewer{position:fixed;inset:0;margin:auto;padding:0;border:0;max-width:none;max-height:none;width:100%;height:100%;height:100dvh;background:#0a0a0a;color:#f5f5f5;overflow:hidden}
+.gallery-viewer::backdrop{background:rgba(0,0,0,.96)}
+.gallery-viewer[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.gallery-viewer__bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px clamp(16px,4vw,48px);font-size:14px;color:#ddd}
+.gallery-viewer__stage{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;align-items:center;gap:12px;padding:0 clamp(12px,3vw,36px);min-height:0;touch-action:pan-y}
+.gallery-viewer__image{display:block;min-width:0;min-height:0;max-width:100%;max-height:100%;width:100%;height:100%;object-fit:contain;justify-self:center;border-radius:8px}
+.gallery-viewer__button{width:48px;height:48px;display:grid;place-items:center;border:1px solid #666;border-radius:50%;background:#202020;color:#fff;cursor:pointer;font-size:25px;line-height:1}
+.gallery-viewer__button:hover{border-color:#e23b40;background:#303030}.gallery-viewer__button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.gallery-viewer__caption{text-align:center;padding:12px 20px max(18px,env(safe-area-inset-bottom));color:#ddd;font-size:15px;line-height:1.4}
+@media(max-width:600px){.gallery-viewer__stage{grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr) auto;column-gap:16px;row-gap:8px;padding:0 12px 4px}.gallery-viewer__image{grid-column:1 / -1;grid-row:1}.gallery-viewer__prev{grid-column:1;grid-row:2;justify-self:end}.gallery-viewer__next{grid-column:2;grid-row:2;justify-self:start}.gallery-viewer__button{width:44px;height:44px}}
+
+.gallery-viewer__button[hidden]{display:none}
