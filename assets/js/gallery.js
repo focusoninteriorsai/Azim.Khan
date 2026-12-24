@@ -20,6 +20,8 @@
     index = (i + items.length) % items.length;
     var item = items[index], thumb = item.querySelector('img');
     image.src = item.getAttribute('data-full') || thumb.getAttribute('src');
+    image.decoding = 'async';
+    [items[(index + 1) % items.length], items[(index - 1 + items.length) % items.length]].forEach(function (n) { var t2 = n.querySelector('img'), full = n.getAttribute('data-full') || (t2 && t2.getAttribute('src')); if (full) { var pre = new Image(); pre.decoding = 'async'; pre.src = full; } });
     image.alt = item.getAttribute('data-alt') || thumb.alt;
     caption.textContent = image.alt;
     count.textContent = (index + 1) + ' / ' + items.length;

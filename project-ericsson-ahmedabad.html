@@ -389,7 +389,7 @@ h1,h2,h3,h4{margin:0;font-weight:650;letter-spacing:-.025em;line-height:1.08;tex
         <p class="lead hero-fade" style="--d:.3s">A compact technology office with access-controlled entry, a boardroom under a navy slatted ceiling and a pantry lit by red and yellow pendants.</p>
         <div class="chip-row pd-chips hero-fade" style="--d:.4s"><span class="chip">Technology</span><span class="chip">Ahmedabad, Gujarat</span><span class="chip chip--red">3,500 sq ft</span></div>
         <figure class="frame pd-hero-img hero-fade" style="--d:.5s;margin-bottom:0">
-          <img src="assets/images/ericsson-c-a.webp" width="1200" height="954" alt="Boardroom with navy slatted ceiling at Ericsson, Ahmedabad" fetchpriority="high">
+          <img src="assets/images/ericsson-c-a.webp" alt="Boardroom with navy slatted ceiling at Ericsson, Ahmedabad" fetchpriority="high" width="1200" height="954" decoding="async">
         </figure>
       </div>
     </section>
@@ -420,17 +420,17 @@ h1,h2,h3,h4{margin:0;font-weight:650;letter-spacing:-.025em;line-height:1.08;tex
         </div>
         <div class="gallery" data-stagger="0.06">
           <button type="button" disabled class="g-item " data-full="assets/images/ericsson-c-a.webp" data-alt="Boardroom with navy slatted ceiling" aria-label="Open image: Boardroom with navy slatted ceiling">
-            <img src="assets/images/ericsson-c-a.webp" width="1200" height="954" alt="" loading="lazy" decoding="async">
+            <img src="assets/images/ericsson-c-a.webp" alt="" loading="lazy" width="1200" height="954" decoding="async">
             <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9V4h5"/><path d="M20 9V4h-5"/><path d="M4 15v5h5"/><path d="M20 15v5h-5"/></svg></span>
             <span class="gallery-caption">Boardroom with navy slatted ceiling</span>
           </button>
           <button type="button" disabled class="g-item " data-full="assets/images/ericsson-c-b.webp" data-alt="Pantry with red and yellow pendants" aria-label="Open image: Pantry with red and yellow pendants">
-            <img src="assets/images/ericsson-c-b.webp" width="1200" height="952" alt="" loading="lazy" decoding="async">
+            <img src="assets/images/ericsson-c-b.webp" alt="" loading="lazy" width="1200" height="952" decoding="async">
             <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9V4h5"/><path d="M20 9V4h-5"/><path d="M4 15v5h5"/><path d="M20 15v5h-5"/></svg></span>
             <span class="gallery-caption">Pantry with red and yellow pendants</span>
           </button>
           <button type="button" disabled class="g-item " data-full="assets/images/ericsson-arch.webp" data-alt="Access-controlled turnstile entry" aria-label="Open image: Access-controlled turnstile entry">
-            <img src="assets/images/ericsson-arch.webp" width="1400" height="801" alt="" loading="lazy" decoding="async">
+            <img src="assets/images/ericsson-arch.webp" alt="" loading="lazy" width="1200" height="687" decoding="async">
             <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9V4h5"/><path d="M20 9V4h-5"/><path d="M4 15v5h5"/><path d="M20 15v5h-5"/></svg></span>
             <span class="gallery-caption">Access-controlled turnstile entry</span>
           </button>
@@ -586,7 +586,7 @@ h1,h2,h3,h4{margin:0;font-weight:650;letter-spacing:-.025em;line-height:1.08;tex
       entries.forEach(function (entry) {
         if (entry.isIntersecting) { entry.target.classList.add('is-in'); io.unobserve(entry.target); }
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    }, { threshold: 0.12, rootMargin: '120px 0px -6% 0px' });
     Array.prototype.forEach.call(revealItems, function (el) { io.observe(el); });
   }
 

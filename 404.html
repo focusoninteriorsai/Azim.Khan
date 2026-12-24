@@ -489,7 +489,7 @@ h1,h2,h3,h4{margin:0;font-weight:650;letter-spacing:-.025em;line-height:1.08;tex
       entries.forEach(function (entry) {
         if (entry.isIntersecting) { entry.target.classList.add('is-in'); io.unobserve(entry.target); }
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    }, { threshold: 0.12, rootMargin: '120px 0px -6% 0px' });
     Array.prototype.forEach.call(revealItems, function (el) { io.observe(el); });
   }
 

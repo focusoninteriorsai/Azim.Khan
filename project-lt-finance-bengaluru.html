@@ -417,17 +417,17 @@ h1,h2,h3,h4{margin:0;font-weight:650;letter-spacing:-.025em;line-height:1.08;tex
         </div>
         <div class="gallery gallery--small" data-stagger="0.06">
           <button type="button" disabled class="g-item " data-full="assets/images/lt-blr-arch.webp" data-alt="Training room with timber cladding and planted screens" aria-label="Open image: Training room with timber cladding and planted screens">
-            <img src="assets/images/lt-blr-arch.webp" width="380" height="204" alt="" loading="lazy" decoding="async">
+            <img src="assets/images/lt-blr-arch.webp" alt="" loading="lazy" width="380" height="204" decoding="async">
             <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9V4h5"/><path d="M20 9V4h-5"/><path d="M4 15v5h5"/><path d="M20 15v5h-5"/></svg></span>
             <span class="gallery-caption">Training room with timber cladding and planted screens</span>
           </button>
           <button type="button" disabled class="g-item " data-full="assets/images/lt-blr-a.webp" data-alt="Arched booth against emerald walls" aria-label="Open image: Arched booth against emerald walls">
-            <img src="assets/images/lt-blr-a.webp" width="244" height="197" alt="" loading="lazy" decoding="async">
+            <img src="assets/images/lt-blr-a.webp" alt="" loading="lazy" width="244" height="197" decoding="async">
             <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9V4h5"/><path d="M20 9V4h-5"/><path d="M4 15v5h5"/><path d="M20 15v5h-5"/></svg></span>
             <span class="gallery-caption">Arched booth against emerald walls</span>
           </button>
           <button type="button" disabled class="g-item " data-full="assets/images/lt-blr-b.webp" data-alt="Recreation lounge" aria-label="Open image: Recreation lounge">
-            <img src="assets/images/lt-blr-b.webp" width="242" height="197" alt="" loading="lazy" decoding="async">
+            <img src="assets/images/lt-blr-b.webp" alt="" loading="lazy" width="242" height="197" decoding="async">
             <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9V4h5"/><path d="M20 9V4h-5"/><path d="M4 15v5h5"/><path d="M20 15v5h-5"/></svg></span>
             <span class="gallery-caption">Recreation lounge</span>
           </button>
@@ -583,7 +583,7 @@ h1,h2,h3,h4{margin:0;font-weight:650;letter-spacing:-.025em;line-height:1.08;tex
       entries.forEach(function (entry) {
         if (entry.isIntersecting) { entry.target.classList.add('is-in'); io.unobserve(entry.target); }
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    }, { threshold: 0.12, rootMargin: '120px 0px -6% 0px' });
     Array.prototype.forEach.call(revealItems, function (el) { io.observe(el); });
   }
 
