@@ -30,9 +30,20 @@ package with `python3 wordpress-portfolio/tools/build_package.py` (validated by
 - **Caching:** `_headers` (Netlify/Cloudflare Pages) and `.htaccess` (Apache/Hostinger) serve `/assets/*` with a 1-year immutable `Cache-Control` while HTML revalidates — repeat visits download almost nothing. GitHub Pages ignores both files harmlessly.
 - The shared inline CSS/JS architecture is kept deliberately: the WordPress package builder (`wordpress-portfolio/tools/build_package.py`) assembles the theme from those blocks and validates that they stay identical across pages.
 
+## Complete review fixes (Dec 2026)
+
+A full review pass (every page, desktop → mobile) fixed frame-fit issues where text/icons did not sit properly inside their frames, and removed the résumé download buttons at the owner's request:
+
+- Removed all "Download résumé" buttons/cards (Home hero + CTA, About, Contact) and the linked PDF copies (`assets/docs/`); résumé facts remain on the site. A regression test asserts no page links to a résumé PDF.
+- Home stat cards and Highlights big numbers: long figures ("₹100 Cr", "20 Lakh+") no longer use `nowrap` at oversized clamps (they were clipped by card `overflow:hidden`); the unit label now sits on its own line under the number.
+- Experience "Career at a glance" now uses a 5-column grid for the five roles (was 3 columns, leaving an orphan row) with shorter date tags; the tablet layout spans the current-role card. The timeline date column widened (180px → 200px, line re-centred) with a smaller date font so ranges like "Apr 2021 – Oct 2025" fit on one line.
+- Hero meta strip uses equal `minmax(0,1fr)` columns (was `auto`, overflowing toward the portrait); the intro subtitle and hero eyebrow are shortened to fit mobile widths; eyebrows get smaller type/tracking under 640px.
+- Shared frame hardening on every page: chips cap at container width and wrap instead of overflowing (e.g. the Contact office chip on mobile), image caption pills wrap inside their frame, the toast caps at viewport width, and icons inside frames (`link-arrow`, `.icon`, project-meta, crumbs, toast) are `flex:none` so they never shrink out of their frames.
+- Contact grid switches to 2 columns so the four channels align as a clean 2×2 after the résumé card removal; expertise C.Q.E.T. letter frames centre against their text; the gallery summary "+" frame and video play glyph get optical sizing tweaks.
+
 ## Résumé updates
 
-Content synced from `Azim_Khan_Resume (2) (1).pdf` (downloadable copy: `assets/docs/Azim-Khan-Resume.pdf`, linked from Home, About and Contact):
+Content synced from `Azim_Khan_Resume (2) (1).pdf`:
 
 - Scale: ₹100 Cr annual turnover for 3 consecutive years (20% gross margin, ~15% EBITDA, ~10% net profit), 20 lakh+ sq ft delivered in two years, 100+ projects, team of 100+, 100% key-account retention at ~80% on-time handovers.
 - Five-role timeline with exact dates (Backend Operator Sep 2017 → Facility Manager → Operations Manager → Head of Operations Apr 2021 – Oct 2025 → CEO Nov 2025), RDash ERP adoption, region-wise hubs (Bengaluru South, Mumbai West, East to follow) and the ₹16.35 Cr central-kitchen value-engineering example.
