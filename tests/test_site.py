@@ -110,6 +110,7 @@ class StaticSiteTests(unittest.TestCase):
             with self.subTest(page=page.name):
                 text = page.read_text(encoding='utf-8')
                 self.assertIn('mailto:kazim5942@gmail.com', text)
+                self.assertIn('mailto:connect@azimkhan.me', text)
                 self.assertIn('tel:+919910565534', text)
                 self.assertNotIn('info@focusoninterior.in', text)
                 self.assertIn('@media(max-width:1200px){.site-header{position:relative', text)
@@ -159,6 +160,10 @@ class StaticSiteTests(unittest.TestCase):
         home = (ROOT / 'index.html').read_text(encoding='utf-8')
         self.assertIn('<link rel="preload" as="image" href="assets/images/azim-khan-profile-3.webp"', home)
         self.assertIn('full: 1150', home)
+
+        contact = (ROOT / 'contact.html').read_text(encoding='utf-8')
+        self.assertIn('data-copy="connect@azimkhan.me"', contact)
+        self.assertIn('https://azimkhan.me/', contact)
 
     def test_project_photo_collections_match_assets(self):
         text = (ROOT / 'projects.html').read_text(encoding='utf-8')
