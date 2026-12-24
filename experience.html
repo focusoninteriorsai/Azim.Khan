@@ -70,8 +70,8 @@ ul,ol{margin:0;padding:0;list-style:none}
 
 /* ---------- typography ---------- */
 h1,h2,h3,h4{margin:0;font-weight:650;letter-spacing:-.025em;line-height:1.08;text-wrap:balance}
-.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:12.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-.eyebrow::before{content:"";width:28px;height:1px;background:var(--red)}
+.eyebrow{display:inline-flex;max-width:100%;align-items:center;gap:12px;font-size:12.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.eyebrow::before{content:"";width:28px;height:1px;flex:none;background:var(--red)}
 .display{font-size:clamp(48px,8vw,112px);font-weight:700;letter-spacing:-.05em;line-height:.95}
 .h1{font-size:clamp(42px,6.4vw,88px);font-weight:700;letter-spacing:-.045em;line-height:1}
 .h2{font-size:clamp(34px,4.6vw,60px);letter-spacing:-.04em;line-height:1.04}
@@ -102,7 +102,7 @@ h1,h2,h3,h4{margin:0;font-weight:650;letter-spacing:-.025em;line-height:1.08;tex
 .btn--ghost:hover{background:rgba(255,255,255,.07);border-color:#555;transform:translateY(-2px)}
 .btn--sm{min-height:42px;padding:0 18px;font-size:14.5px}
 .link-arrow{position:relative;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15.5px;color:var(--text);padding-bottom:5px}
-.link-arrow svg{width:17px;height:17px;transition:transform .4s var(--ease)}
+.link-arrow svg{width:17px;height:17px;flex:none;transition:transform .4s var(--ease)}
 .link-arrow::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;background:var(--red);transform:scaleX(.22);transform-origin:left;transition:transform .5s var(--ease)}
 .link-arrow:hover::after,.link-arrow:focus-visible::after{transform:scaleX(1)}
 .link-arrow:hover svg{transform:translateX(3px)}
@@ -110,11 +110,11 @@ h1,h2,h3,h4{margin:0;font-weight:650;letter-spacing:-.025em;line-height:1.08;tex
 .text-link:hover{background-size:100% 1.5px}
 
 /* ---------- chips & icons ---------- */
-.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,.03);font-size:13.5px;color:#d6d6d6;line-height:1.3}
+.chip{display:inline-flex;max-width:100%;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,.03);font-size:13.5px;color:#d6d6d6;line-height:1.3}
 .chip--red{border-color:rgba(229,57,53,.4);background:var(--red-soft);color:#ffb3ad}
 .chip-row{display:flex;flex-wrap:wrap;gap:8px}
 .icon{width:50px;height:50px;flex:none;border-radius:15px;display:grid;place-items:center;background:var(--red-soft);border:1px solid rgba(229,57,53,.28);color:var(--red-hi);transition:transform .5s var(--ease),background-color .3s}
-.icon svg{width:23px;height:23px}
+.icon svg{width:23px;height:23px;flex:none}
 
 /* ---------- cards ---------- */
 .card{position:relative;overflow:hidden;background:linear-gradient(180deg,#232323 0%,#1d1d1d 100%);border:1px solid var(--border);border-radius:var(--radius);padding:clamp(24px,2.6vw,34px);transition:transform .55s var(--ease),border-color .4s,box-shadow .55s var(--ease)}
@@ -138,8 +138,8 @@ h1,h2,h3,h4{margin:0;font-weight:650;letter-spacing:-.025em;line-height:1.08;tex
 .frame{position:relative;overflow:hidden;border-radius:var(--radius-lg);border:1px solid var(--border);background:#1a1a1a}
 .frame img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
 .frame:hover img{transform:scale(1.04)}
-.frame figcaption,.frame .caption{position:absolute;left:16px;bottom:16px;right:16px;display:flex;justify-content:space-between;gap:12px;font-size:13px;color:#e6e6e6}
-.frame .caption span{background:rgba(17,17,17,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.08);padding:7px 12px;border-radius:999px}
+.frame figcaption,.frame .caption{position:absolute;left:16px;bottom:16px;right:16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px;color:#e6e6e6}
+.frame .caption span{background:rgba(17,17,17,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.08);padding:7px 12px;border-radius:999px;max-width:100%;overflow-wrap:break-word}
 .img-missing{display:grid;place-items:center;background:repeating-linear-gradient(135deg,#1c1c1c 0 12px,#202020 12px 24px)}
 .img-missing img{opacity:0}
 .img-missing::after{content:attr(data-fallback);position:absolute;inset:auto 0 50% 0;transform:translateY(50%);text-align:center;font-size:13px;color:#929292;padding:0 16px}
@@ -157,7 +157,7 @@ h1,h2,h3,h4{margin:0;font-weight:650;letter-spacing:-.025em;line-height:1.08;tex
 .project-body h3{font-size:clamp(20px,1.7vw,23px)}
 .project-meta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;color:var(--muted)}
 .project-meta span{display:inline-flex;align-items:center;gap:6px}
-.project-meta svg{width:15px;height:15px;color:#929292}
+.project-meta svg{width:15px;height:15px;flex:none;color:#929292}
 .project-body p{color:var(--muted);font-size:15.5px;line-height:1.6}
 .project-body .link-arrow{margin-top:auto;padding-top:10px;align-self:flex-start}
 .project-link::before{content:"";position:absolute;inset:0;z-index:3}
@@ -205,7 +205,7 @@ h1,h2,h3,h4{margin:0;font-weight:650;letter-spacing:-.025em;line-height:1.08;tex
 .crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13.5px;color:#929292;margin-bottom:22px}
 .crumbs a{color:var(--muted);transition:color .2s}
 .crumbs a:hover{color:var(--text)}
-.crumbs svg{width:14px;height:14px}
+.crumbs svg{width:14px;height:14px;flex:none}
 
 /* ---------- reveal system ---------- */
 .reveal-line{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
@@ -247,8 +247,8 @@ h1,h2,h3,h4{margin:0;font-weight:650;letter-spacing:-.025em;line-height:1.08;tex
 .to-top svg{width:15px;height:15px;transform:rotate(-90deg)}
 
 /* ---------- toast ---------- */
-.toast{position:fixed;left:50%;bottom:max(24px,env(safe-area-inset-bottom));z-index:250;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#262626;border:1px solid #3d3d3d;color:var(--text);padding:12px 18px;border-radius:999px;font-size:14.5px;display:flex;align-items:center;gap:10px;box-shadow:0 20px 40px -20px #000;transition:opacity .35s var(--ease),transform .45s var(--ease)}
-.toast svg{width:17px;height:17px;color:#57d18a}
+.toast{position:fixed;left:50%;bottom:max(24px,env(safe-area-inset-bottom));z-index:250;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#262626;border:1px solid #3d3d3d;color:var(--text);padding:12px 18px;border-radius:999px;font-size:14.5px;display:flex;align-items:center;gap:10px;max-width:calc(100vw - 32px);text-align:center;box-shadow:0 20px 40px -20px #000;transition:opacity .35s var(--ease),transform .45s var(--ease)}
+.toast svg{width:17px;height:17px;flex:none;color:#57d18a}
 .toast.is-show{opacity:1;transform:translate(-50%,0)}
 
 /* ---------- responsive (shared) ---------- */
@@ -273,6 +273,8 @@ h1,h2,h3,h4{margin:0;font-weight:650;letter-spacing:-.025em;line-height:1.08;tex
   .btn-row{flex-direction:column;align-items:stretch}
   .footer-top{grid-template-columns:1fr}
   .brand-text small{display:none}
+  .eyebrow{gap:10px;font-size:11px;letter-spacing:.14em}
+  .eyebrow::before{width:20px}
   :root{--header-h:68px}
 }
 @media (max-width:360px){
@@ -293,24 +295,24 @@ h1,h2,h3,h4{margin:0;font-weight:650;letter-spacing:-.025em;line-height:1.08;tex
 }
 
 /* ====== Page-specific styles ====== */
-.roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,24px)}
+.roles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(16px,2vw,24px)}
 .role{display:flex;flex-direction:column}
-.role .tag{display:inline-flex;align-self:flex-start;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--border);color:var(--muted)}
+.role .tag{display:inline-flex;align-self:flex-start;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.1em;line-height:1.35;text-transform:uppercase;border:1px solid var(--border);color:var(--muted)}
 .role.is-current .tag{border-color:rgba(229,57,53,.45);color:#ffb3ad;background:var(--red-soft)}
 .role h3{margin-top:22px;font-size:clamp(22px,2vw,27px)}
-.role .org{margin-top:6px;font-size:15px;color:var(--muted)}
+.role .org{margin-top:6px;font-size:14.5px;color:var(--muted)}
 .role .arrow{margin-top:auto;padding-top:26px;color:#5a5a5a}
 .role .arrow svg{width:22px;height:22px}
 .role.is-current .arrow{color:var(--red-hi)}
 
 /* timeline */
 .timeline{position:relative;margin-top:clamp(40px,5vw,64px)}
-.timeline::before,.tl-progress{content:"";position:absolute;left:207px;top:8px;bottom:8px;width:2px;border-radius:2px;background:var(--border)}
+.timeline::before,.tl-progress{content:"";position:absolute;left:227px;top:8px;bottom:8px;width:2px;border-radius:2px;background:var(--border)}
 .tl-progress{background:linear-gradient(180deg,var(--red-hi),var(--red));transform-origin:top;transform:scaleY(var(--p,0));z-index:1}
-.tl-item{position:relative;display:grid;grid-template-columns:180px 56px minmax(0,1fr);align-items:start;padding-bottom:clamp(28px,3.4vw,44px)}
+.tl-item{position:relative;display:grid;grid-template-columns:200px 56px minmax(0,1fr);align-items:start;padding-bottom:clamp(28px,3.4vw,44px)}
 .tl-item:last-child{padding-bottom:0}
 .tl-date{padding-top:24px;text-align:right}
-.tl-date strong{display:block;font-size:clamp(18px,1.6vw,21px);font-weight:650;letter-spacing:-.02em}
+.tl-date strong{display:block;font-size:clamp(16px,1.5vw,18px);font-weight:650;letter-spacing:-.02em}
 .tl-date span{display:block;margin-top:4px;font-size:13px;color:#929292;line-height:1.4}
 .tl-node{position:relative;z-index:2;justify-self:center;margin-top:30px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:2px solid #555;transition:border-color .5s,background-color .5s,box-shadow .5s}
 .tl-item.is-in .tl-node{border-color:var(--red);box-shadow:0 0 0 6px rgba(229,57,53,.13)}
@@ -330,8 +332,10 @@ h1,h2,h3,h4{margin:0;font-weight:650;letter-spacing:-.025em;line-height:1.08;tex
 .tl-card .chip-row{margin-top:18px}
 .tl-card .source{margin-top:18px}
 .tl-dates-note{margin-top:28px}
+@media (max-width:1200px){.roles{grid-template-columns:repeat(3,minmax(0,1fr))}.role.is-current{grid-column:span 2}}
 @media (max-width:900px){
   .roles{grid-template-columns:1fr}
+  .role.is-current{grid-column:auto}
   .timeline::before,.tl-progress{left:9px}
   .tl-item{grid-template-columns:40px minmax(0,1fr);grid-template-areas:"node date" "node card"}
   .tl-node{grid-area:node;justify-self:start;margin-top:4px!important}
@@ -402,11 +406,11 @@ h1,h2,h3,h4{margin:0;font-weight:650;letter-spacing:-.025em;line-height:1.08;tex
       <div class="container">
         <h2 class="sr-only" id="glance-title">Career at a glance</h2>
         <ol class="roles" data-stagger="0.1">
-          <li class="card role"><span class="tag">Sep 2017 – Jun 2018</span><h3>Backend Operator</h3><p class="org">FocusOn Interiors</p><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></li>
-          <li class="card role"><span class="tag">Jun 2018 – Apr 2019</span><h3>Facility Manager</h3><p class="org">FocusOn Interiors</p><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></li>
-          <li class="card role"><span class="tag">Apr 2019 – Mar 2021</span><h3>Operations Manager</h3><p class="org">FocusOn Interiors</p><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></li>
-          <li class="card role"><span class="tag">Apr 2021 – Oct 2025</span><h3>Head of Operations</h3><p class="org">FocusOn Interiors</p><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></li>
-          <li class="card role is-current"><span class="tag">Current · Nov 2025</span><h3>Chief Executive Officer</h3><p class="org">FocusOn Interiors</p><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></li>
+          <li class="card role"><span class="tag">2017 – 2018</span><h3>Backend Operator</h3><p class="org">FocusOn Interiors</p><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></li>
+          <li class="card role"><span class="tag">2018 – 2019</span><h3>Facility Manager</h3><p class="org">FocusOn Interiors</p><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></li>
+          <li class="card role"><span class="tag">2019 – 2021</span><h3>Operations Manager</h3><p class="org">FocusOn Interiors</p><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></li>
+          <li class="card role"><span class="tag">2021 – 2025</span><h3>Head of Operations</h3><p class="org">FocusOn Interiors</p><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></li>
+          <li class="card role is-current"><span class="tag">Nov 2025 →</span><h3>Chief Executive Officer</h3><p class="org">FocusOn Interiors</p><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></li>
         </ol>
       </div>
     </section>

@@ -115,22 +115,37 @@ class StaticSiteTests(unittest.TestCase):
                 self.assertIn('@media(max-width:1200px){.site-header{position:relative', text)
 
 
-    def test_resume_facts_and_download(self):
-        self.assertTrue((ROOT / 'assets/docs/Azim-Khan-Resume.pdf').is_file())
+    def test_resume_facts_and_no_download_option(self):
         checks = {
-            'index.html': ['\u20b9100 Cr', '20 Lakh+ sq ft', 'assets/docs/Azim-Khan-Resume.pdf'],
+            'index.html': ['\u20b9100 Cr', '20 Lakh+ sq ft'],
             'about.html': ['November 2025', 'IGBCIM01260752', 'Strategic Planning Foundations', 'azimkhan.me'],
             'experience.html': ['Facility Manager', 'Operations Manager', 'RDash', '16.35', 'M Moser'],
             'expertise.html': ['P&amp;L ownership', 'NBC 2016', 'value engineering'],
             'highlights.html': ['\u20b9100 Cr', '20 Lakh+', '100%', 'IGBCIM01260752'],
             'projects.html': ['55,000 sq ft', 'Noida', 'Emversity', 'crash programme'],
-            'contact.html': ['assets/docs/Azim-Khan-Resume.pdf', 'Bengaluru (South)'],
+            'contact.html': ['Bengaluru (South)'],
         }
         for name, needles in checks.items():
             text = (ROOT / name).read_text(encoding='utf-8')
             for needle in needles:
                 with self.subTest(page=name, needle=needle):
                     self.assertIn(needle, text)
+        for page in PAGES:
+            with self.subTest(page=page.name):
+                text = page.read_text(encoding='utf-8')
+                self.assertNotIn('Azim-Khan-Resume.pdf', text)
+                self.assertNotIn('Download résumé', text)
+
+    def test_frame_fit_fixes_from_complete_review(self):
+        home = (ROOT / 'index.html').read_text(encoding='utf-8')
+        self.assertNotIn('white-space:nowrap;font-size:clamp(46px', home)
+        self.assertIn('repeat(3,minmax(0,1fr));justify-content:start', home)
+        experience = (ROOT / 'experience.html').read_text(encoding='utf-8')
+        self.assertIn('.roles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))', experience)
+        self.assertIn('left:227px', experience)
+        highlights = (ROOT / 'highlights.html').read_text(encoding='utf-8')
+        self.assertNotIn('white-space:nowrap;font-size:clamp(54px', highlights)
+        self.assertIn('.chip{display:inline-flex;max-width:100%', highlights)
 
     def test_images_have_dimensions_and_async_decoding(self):
         for name, document in self.documents.items():

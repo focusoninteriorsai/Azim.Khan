@@ -28,7 +28,7 @@
       <div class="intro-inner">
         <p class="intro-name"><span class="ch" style="--i:0" aria-hidden="true">A</span><span class="ch" style="--i:1" aria-hidden="true">z</span><span class="ch" style="--i:2" aria-hidden="true">i</span><span class="ch" style="--i:3" aria-hidden="true">m</span><span class="ch sp" aria-hidden="true">&nbsp;</span><span class="ch" style="--i:5" aria-hidden="true">K</span><span class="ch" style="--i:6" aria-hidden="true">h</span><span class="ch" style="--i:7" aria-hidden="true">a</span><span class="ch" style="--i:8" aria-hidden="true">n</span><span class="ch dot" style="--i:9" aria-hidden="true">.</span></p>
         <span class="intro-rule"></span>
-        <p class="intro-sub">Chief Executive Officer · FocusOn Interiors</p>
+        <p class="intro-sub">CEO · FocusOn Interiors</p>
       </div>
     </div>
 
@@ -36,14 +36,14 @@
       <div class="hero-bg" aria-hidden="true"></div>
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow hero-fade" style="--d:.05s">Chief Executive Officer · FocusOn Interiors</p>
+          <p class="eyebrow hero-fade" style="--d:.05s">CEO · FocusOn Interiors</p>
           <h1 class="display" id="hero-title"><span class="reveal-line"><span class="grad" style="--d:.12s">Azim Khan</span></span></h1>
           <p class="hero-tagline"><span class="reveal-line"><span style="--d:.26s">From Backend Operator</span></span><span class="reveal-line"><span style="--d:.36s">to <span class="accent">Chief Executive Officer.</span></span></span></p>
           <p class="lead hero-fade" style="--d:.55s">Azim Khan leads <strong>FocusOn Interiors</strong>, a PAN-India design-and-build firm for workplaces and industrial environments. Since 2017, he has built a <strong>₹100 Cr annual business</strong> and delivered <strong>100+ projects across India</strong> for organisations including <strong>Infosys, L&amp;T Finance and Luminous</strong> — ensuring design intent translates into seamless execution on the ground.</p>
           <div class="btn-row hero-fade" style="--d:.68s">
             <a class="btn btn--primary" href="/contact/">Start a conversation <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
             <a class="btn btn--ghost" href="/experience/">Explore the journey</a>
-            <a class="btn btn--ghost" href="/wp-content/themes/azim-portfolio/assets/docs/Azim-Khan-Resume.pdf" download>Download résumé</a>
+            
           </div>
           <div class="hero-meta hero-fade" style="--d:.82s">
             <div><strong>₹100 Cr</strong><span>annual turnover · 3 straight years</span></div>
@@ -243,7 +243,7 @@
           <div class="btn-row">
             <a class="btn btn--primary" href="mailto:kazim5942@gmail.com?subject=Enquiry%20for%20Azim%20Khan">Email Azim <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
             <a class="btn btn--ghost" href="https://in.linkedin.com/in/azim-khan-1424561a9" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
-            <a class="btn btn--ghost" href="/wp-content/themes/azim-portfolio/assets/docs/Azim-Khan-Resume.pdf" download>Download résumé</a>
+            
           </div>
         </div>
       </div>
@@ -311,7 +311,7 @@
           <div class="fact"><dt>Base</dt><dd>New Delhi, India<span>PAN-India delivery</span></dd></div>
           <div class="fact"><dt>Company</dt><dd>FocusOn Interiors<span>Design-build &amp; turnkey interiors, est. 2017</span></dd></div>
         </dl>
-        <div class="btn-row" style="margin-top:28px" data-reveal><a class="btn btn--ghost" href="/wp-content/themes/azim-portfolio/assets/docs/Azim-Khan-Resume.pdf" download>Download résumé (PDF)</a><a class="btn btn--ghost" href="https://azimkhan.me/" target="_blank" rel="noopener noreferrer">azimkhan.me ↗</a></div>
+        <div class="btn-row" style="margin-top:28px" data-reveal><a class="btn btn--ghost" href="https://azimkhan.me/" target="_blank" rel="noopener noreferrer">azimkhan.me ↗</a></div>
       </div>
     </section>
 
@@ -458,11 +458,11 @@
       <div class="container">
         <h2 class="sr-only" id="glance-title">Career at a glance</h2>
         <ol class="roles" data-stagger="0.1">
-          <li class="card role"><span class="tag">Sep 2017 – Jun 2018</span><h3>Backend Operator</h3><p class="org">FocusOn Interiors</p><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></li>
-          <li class="card role"><span class="tag">Jun 2018 – Apr 2019</span><h3>Facility Manager</h3><p class="org">FocusOn Interiors</p><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></li>
-          <li class="card role"><span class="tag">Apr 2019 – Mar 2021</span><h3>Operations Manager</h3><p class="org">FocusOn Interiors</p><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></li>
-          <li class="card role"><span class="tag">Apr 2021 – Oct 2025</span><h3>Head of Operations</h3><p class="org">FocusOn Interiors</p><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></li>
-          <li class="card role is-current"><span class="tag">Current · Nov 2025</span><h3>Chief Executive Officer</h3><p class="org">FocusOn Interiors</p><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></li>
+          <li class="card role"><span class="tag">2017 – 2018</span><h3>Backend Operator</h3><p class="org">FocusOn Interiors</p><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></li>
+          <li class="card role"><span class="tag">2018 – 2019</span><h3>Facility Manager</h3><p class="org">FocusOn Interiors</p><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></li>
+          <li class="card role"><span class="tag">2019 – 2021</span><h3>Operations Manager</h3><p class="org">FocusOn Interiors</p><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></li>
+          <li class="card role"><span class="tag">2021 – 2025</span><h3>Head of Operations</h3><p class="org">FocusOn Interiors</p><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></li>
+          <li class="card role is-current"><span class="tag">Nov 2025 →</span><h3>Chief Executive Officer</h3><p class="org">FocusOn Interiors</p><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></li>
         </ol>
       </div>
     </section>
@@ -1159,13 +1159,7 @@
             <p class="hint">Connect and follow updates</p>
             <div class="actions"><a class="btn btn--ghost" href="https://in.linkedin.com/in/azim-khan-1424561a9" target="_blank" rel="noopener noreferrer">Open LinkedIn <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></div>
           </article>
-          <article class="c-card">
-            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 2.5h8L19 8v13.5H6Z"/><path d="M14 2.5V8h5"/><path d="M9 12h6M9 15.5h6"/></svg></span>
-            <p class="label">Résumé</p>
-            <p class="value">Azim Khan — CEO</p>
-            <p class="hint">Experience, projects &amp; certifications · PDF</p>
-            <div class="actions"><a class="btn btn--ghost" href="/wp-content/themes/azim-portfolio/assets/docs/Azim-Khan-Resume.pdf" download>Download résumé <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></div>
-          </article>
+          
           <article class="c-card">
             <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg></span>
             <p class="label">Company website</p>
@@ -1221,7 +1215,7 @@
             <h2 class="h2" id="net-title">Let’s stay <span class="accent">connected.</span></h2>
             <p class="lead">Follow Azim Khan on LinkedIn for project updates, hiring news and FocusOn’s growth across India.</p>
           </div>
-          <div class="btn-row"><a class="btn btn--primary" href="https://in.linkedin.com/in/azim-khan-1424561a9" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a><a class="btn btn--ghost" href="https://focusoninteriorsai.github.io/Azim.khan-VCard/" target="_blank" rel="noopener noreferrer">Digital business card <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a><a class="btn btn--ghost" href="/wp-content/themes/azim-portfolio/assets/docs/Azim-Khan-Resume.pdf" download>Download résumé</a></div>
+          <div class="btn-row"><a class="btn btn--primary" href="https://in.linkedin.com/in/azim-khan-1424561a9" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a><a class="btn btn--ghost" href="https://focusoninteriorsai.github.io/Azim.khan-VCard/" target="_blank" rel="noopener noreferrer">Digital business card <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></div>
         </div>
       </div>
     </section>
