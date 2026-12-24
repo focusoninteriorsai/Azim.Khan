@@ -19,7 +19,7 @@ package with `python3 wordpress-portfolio/tools/build_package.py` (validated by
 - Schindler India, Noida (55,000 sq ft training facility) is stated per Azim Khan’s résumé. The built-up area for Bajaj Finance and the area for Pernod Ricard Dehradun were not supplied and are deliberately not stated. The supplied Bajaj logo reads “Bajaj Housing Finance” while the office signage reads “Bajaj Finance Limited”; replace `assets/logos/bajaj.png` if a Bajaj Finance logo is available.
 - Client and partner logos are in `assets/logos/`; several are cropped from the FocusOn company deck.
 - Project walkthroughs are linked to the FocusOn LinkedIn video feed. LinkedIn embeds require individual public post embed URLs; the company feed itself is not an embeddable video.
-- The site uses the supplied profile photo and the contact details provided for this update.
+- The site uses the supplied profile photo and the contact details provided for this update. A second email, connect@azimkhan.me, is listed alongside kazim5942@gmail.com in a dedicated Contact card and in every page footer.
 - To deploy, publish the files to a static host. Set `404.html` as the custom error page and make social preview image URLs absolute once the public site URL is known.
 
 ## Performance & smoothness (2026 update)
