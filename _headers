@@ -1,0 +1,11 @@
+# Cache & security headers for hosts that read _headers (Netlify / Cloudflare Pages).
+# Long-lived immutable caching for versioned static assets; HTML always revalidates.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

@@ -389,7 +389,7 @@ h1,h2,h3,h4{margin:0;font-weight:650;letter-spacing:-.025em;line-height:1.08;tex
         <p class="lead hero-fade" style="--d:.3s">A 45,000 sq ft design-build office within an industrial campus — an Innovation Hub with a black-marble corridor and screened walls, glass-partitioned floors and open-plan workstations.</p>
         <div class="chip-row pd-chips hero-fade" style="--d:.4s"><span class="chip">Industrial</span><span class="chip">Haridwar, Uttarakhand</span><span class="chip chip--red">45,000 sq ft</span><span class="chip">Design-Build</span></div>
         <figure class="frame pd-hero-img hero-fade" style="--d:.5s;margin-bottom:0">
-          <img src="assets/images/luminous-hub.webp" width="984" height="658" alt="Innovation Hub corridor with black marble floor at Luminous, Haridwar" fetchpriority="high">
+          <img src="assets/images/luminous-hub.webp" alt="Innovation Hub corridor with black marble floor at Luminous, Haridwar" fetchpriority="high" width="984" height="658" decoding="async">
         </figure>
       </div>
     </section>
@@ -420,27 +420,27 @@ h1,h2,h3,h4{margin:0;font-weight:650;letter-spacing:-.025em;line-height:1.08;tex
         </div>
         <div class="gallery" data-stagger="0.06">
           <button type="button" disabled class="g-item g-big" data-full="assets/images/luminous-hub.webp" data-alt="Innovation Hub corridor with black-marble floor" aria-label="Open image: Innovation Hub corridor with black-marble floor">
-            <img src="assets/images/luminous-hub.webp" width="984" height="658" alt="" loading="lazy" decoding="async">
+            <img src="assets/images/luminous-hub.webp" alt="" loading="lazy" width="984" height="658" decoding="async">
             <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9V4h5"/><path d="M20 9V4h-5"/><path d="M4 15v5h5"/><path d="M20 15v5h-5"/></svg></span>
             <span class="gallery-caption">Innovation Hub corridor with black-marble floor</span>
           </button>
           <button type="button" disabled class="g-item g-big" data-full="assets/images/luminous-c-b.webp" data-alt="Innovation Hub entrance" aria-label="Open image: Innovation Hub entrance">
-            <img src="assets/images/luminous-c-b.webp" width="1200" height="973" alt="" loading="lazy" decoding="async">
+            <img src="assets/images/luminous-c-b.webp" alt="" loading="lazy" width="1200" height="973" decoding="async">
             <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9V4h5"/><path d="M20 9V4h-5"/><path d="M4 15v5h5"/><path d="M20 15v5h-5"/></svg></span>
             <span class="gallery-caption">Innovation Hub entrance</span>
           </button>
           <button type="button" disabled class="g-item " data-full="assets/images/luminous-floor.webp" data-alt="Open-plan workstations with acoustic ceiling" aria-label="Open image: Open-plan workstations with acoustic ceiling">
-            <img src="assets/images/luminous-floor.webp" width="1024" height="545" alt="" loading="lazy" decoding="async">
+            <img src="assets/images/luminous-floor.webp" alt="" loading="lazy" width="1024" height="545" decoding="async">
             <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9V4h5"/><path d="M20 9V4h-5"/><path d="M4 15v5h5"/><path d="M20 15v5h-5"/></svg></span>
             <span class="gallery-caption">Open-plan workstations with acoustic ceiling</span>
           </button>
           <button type="button" disabled class="g-item " data-full="assets/images/luminous-c-a.webp" data-alt="Work floor with glass partitions" aria-label="Open image: Work floor with glass partitions">
-            <img src="assets/images/luminous-c-a.webp" width="1200" height="975" alt="" loading="lazy" decoding="async">
+            <img src="assets/images/luminous-c-a.webp" alt="" loading="lazy" width="1200" height="975" decoding="async">
             <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9V4h5"/><path d="M20 9V4h-5"/><path d="M4 15v5h5"/><path d="M20 15v5h-5"/></svg></span>
             <span class="gallery-caption">Work floor with glass partitions</span>
           </button>
           <button type="button" disabled class="g-item " data-full="assets/images/luminous-arch.webp" data-alt="The Luminous facility at Haridwar" aria-label="Open image: The Luminous facility at Haridwar">
-            <img src="assets/images/luminous-arch.webp" width="1400" height="801" alt="" loading="lazy" decoding="async">
+            <img src="assets/images/luminous-arch.webp" alt="" loading="lazy" width="1200" height="687" decoding="async">
             <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9V4h5"/><path d="M20 9V4h-5"/><path d="M4 15v5h5"/><path d="M20 15v5h-5"/></svg></span>
             <span class="gallery-caption">The Luminous facility at Haridwar</span>
           </button>
@@ -596,7 +596,7 @@ h1,h2,h3,h4{margin:0;font-weight:650;letter-spacing:-.025em;line-height:1.08;tex
       entries.forEach(function (entry) {
         if (entry.isIntersecting) { entry.target.classList.add('is-in'); io.unobserve(entry.target); }
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    }, { threshold: 0.12, rootMargin: '120px 0px -6% 0px' });
     Array.prototype.forEach.call(revealItems, function (el) { io.observe(el); });
   }
 

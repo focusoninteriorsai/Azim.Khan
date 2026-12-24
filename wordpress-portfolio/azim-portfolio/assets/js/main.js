@@ -77,7 +77,7 @@
       entries.forEach(function (entry) {
         if (entry.isIntersecting) { entry.target.classList.add('is-in'); io.unobserve(entry.target); }
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    }, { threshold: 0.12, rootMargin: '120px 0px -6% 0px' });
     Array.prototype.forEach.call(revealItems, function (el) { io.observe(el); });
   }
 
@@ -125,7 +125,7 @@ if (document.getElementById('intro') || document.querySelector('[data-scrolllit]
   var doc = document.documentElement;
   var intro = document.getElementById('intro');
   var mode = doc.getAttribute('data-intro') || 'full';
-  var holdFor = { full: 2350, quick: 950, reduced: 700 }[mode] || 2350;
+  var holdFor = { full: 1150, quick: 600, reduced: 450 }[mode] || 2350;
   var finished = false;
 
   function finish() {
@@ -144,7 +144,7 @@ if (document.getElementById('intro') || document.querySelector('[data-scrolllit]
     document.addEventListener('keydown', function onKey(e) {
       if (e.key === 'Escape' || e.key === 'Enter' || e.key === ' ') { finish(); document.removeEventListener('keydown', onKey); }
     });
-    window.setTimeout(finish, 5000); /* hard fallback — never block the page */
+    window.setTimeout(finish, 3500); /* hard fallback — never block the page */
   } else {
     finish();
   }

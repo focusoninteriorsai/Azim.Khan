@@ -115,6 +115,36 @@ class StaticSiteTests(unittest.TestCase):
                 self.assertIn('@media(max-width:1200px){.site-header{position:relative', text)
 
 
+    def test_resume_facts_and_download(self):
+        self.assertTrue((ROOT / 'assets/docs/Azim-Khan-Resume.pdf').is_file())
+        checks = {
+            'index.html': ['\u20b9100 Cr', '20 Lakh+ sq ft', 'assets/docs/Azim-Khan-Resume.pdf'],
+            'about.html': ['November 2025', 'IGBCIM01260752', 'Strategic Planning Foundations', 'azimkhan.me'],
+            'experience.html': ['Facility Manager', 'Operations Manager', 'RDash', '16.35', 'M Moser'],
+            'expertise.html': ['P&amp;L ownership', 'NBC 2016', 'value engineering'],
+            'highlights.html': ['\u20b9100 Cr', '20 Lakh+', '100%', 'IGBCIM01260752'],
+            'projects.html': ['55,000 sq ft', 'Noida', 'Emversity', 'crash programme'],
+            'contact.html': ['assets/docs/Azim-Khan-Resume.pdf', 'Bengaluru (South)'],
+        }
+        for name, needles in checks.items():
+            text = (ROOT / name).read_text(encoding='utf-8')
+            for needle in needles:
+                with self.subTest(page=name, needle=needle):
+                    self.assertIn(needle, text)
+
+    def test_images_have_dimensions_and_async_decoding(self):
+        for name, document in self.documents.items():
+            for image in document.images:
+                with self.subTest(page=name, image=image.get('src')):
+                    self.assertIn('width', image)
+                    self.assertIn('height', image)
+                    self.assertEqual('async', image.get('decoding'))
+
+    def test_hero_preload_and_fast_intro(self):
+        home = (ROOT / 'index.html').read_text(encoding='utf-8')
+        self.assertIn('<link rel="preload" as="image" href="assets/images/azim-khan-profile-3.webp"', home)
+        self.assertIn('full: 1150', home)
+
     def test_project_photo_collections_match_assets(self):
         text = (ROOT / 'projects.html').read_text(encoding='utf-8')
         for folder in ('pernod-ricard', 'schindler', 'bajaj', 'luminous', 'ltfs-1', 'ltfs-2', 'ltfs-3'):

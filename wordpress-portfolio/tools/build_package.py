@@ -534,7 +534,7 @@ def build_wxr(pages: list[dict]) -> str:
 
 # ---------------------------------------------------------------- assets / zip
 
-ASSET_DIRS = ["css", "js", "images", "logos", "media", "project-photos"]
+ASSET_DIRS = ["css", "js", "images", "logos", "media", "project-photos", "docs"]
 
 
 def copy_assets() -> None:
